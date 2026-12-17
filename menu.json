@@ -1,0 +1,1170 @@
+[
+  {
+    "id": "V1",
+    "name": "Pekingsuppe",
+    "description": "Süß-sauer-scharf",
+    "price": 430,
+    "category": "Vorspeisen",
+    "image": "dish-v1-pekingsuppe.webp"
+  },
+  {
+    "id": "V2",
+    "name": "Hühnerfleischsuppe",
+    "description": "Mit Gemüse",
+    "price": 430,
+    "category": "Vorspeisen",
+    "image": "dish-v2-huhnerfleischsuppe.webp"
+  },
+  {
+    "id": "V3A",
+    "name": "Tom Kha · Huhn",
+    "description": "Kokosmilchsuppe mit Zitronengras, Gemüse und Sojasprossen",
+    "price": 450,
+    "category": "Vorspeisen",
+    "image": "dish-v3a-tom-kha-huhn.webp"
+  },
+  {
+    "id": "V3B",
+    "name": "Tom Kha · Garnelen",
+    "description": "Kokosmilchsuppe mit Zitronengras, Gemüse und Sojasprossen",
+    "price": 500,
+    "category": "Vorspeisen",
+    "image": "dish-v3b-tom-kha-garnelen.webp"
+  },
+  {
+    "id": "V4A",
+    "name": "Miso · Tofu",
+    "description": "Japanische Suppe mit Seetang, Lauch und Koriander",
+    "price": 500,
+    "category": "Vorspeisen",
+    "image": "dish-v4a-miso-tofu.webp"
+  },
+  {
+    "id": "V4B",
+    "name": "Miso · Lachs",
+    "description": "Japanische Suppe mit Seetang, Lauch und Koriander",
+    "price": 550,
+    "category": "Vorspeisen",
+    "image": "dish-v4b-miso-lachs.webp"
+  },
+  {
+    "id": "V5A",
+    "name": "Wakame-Salat",
+    "description": "Seetangsalat",
+    "price": 550,
+    "category": "Vorspeisen",
+    "image": "dish-v5a-wakame.webp"
+  },
+  {
+    "id": "V5B",
+    "name": "Edamame",
+    "description": "Grüne Sojabohnen",
+    "price": 550,
+    "category": "Vorspeisen",
+    "image": "dish-v5b-edamame.webp"
+  },
+  {
+    "id": "V10",
+    "name": "Nem Chay",
+    "description": "6 vegetarische Mini-Frühlingsrollen mit Sweet-Chili-Sauce",
+    "price": 400,
+    "category": "Vorspeisen",
+    "image": "dish-v10-nem-chay.webp"
+  },
+  {
+    "id": "V11",
+    "name": "Nem Ha Noi",
+    "description": "2 Frühlingsrollen mit Morcheln, Hackfleisch und Gemüse; Sweet-Chili-Sauce",
+    "price": 450,
+    "category": "Vorspeisen",
+    "image": "dish-v11-nem-ha-noi.webp"
+  },
+  {
+    "id": "V12",
+    "name": "Wan-Tan gebacken",
+    "description": "5 Stück mit Sweet-Chili-Sauce",
+    "price": 500,
+    "category": "Vorspeisen",
+    "image": "wan-tan-gebacken-real.webp"
+  },
+  {
+    "id": "V13",
+    "name": "Garnelen gebacken",
+    "description": "4 Stück mit Sweet-Chili-Sauce",
+    "price": 650,
+    "category": "Vorspeisen",
+    "image": "garnelen-gebacken-real.webp"
+  },
+  {
+    "id": "V14",
+    "name": "Salat",
+    "description": "Mit Dressing",
+    "price": 500,
+    "category": "Vorspeisen",
+    "image": "dish-v14-salat.webp"
+  },
+  {
+    "id": "V15",
+    "name": "Salat mit Huhn",
+    "description": "Paniertes Hühnerfleisch und Dressing",
+    "price": 600,
+    "category": "Vorspeisen",
+    "image": "dish-v15-salat-huhn.webp"
+  },
+  {
+    "id": "V16A",
+    "name": "Sommerrollen · Hähnchen",
+    "description": "Mit gebackenem Hähnchen",
+    "price": 650,
+    "category": "Vorspeisen",
+    "image": "dish-v16a-sommerrollen-huhn.webp"
+  },
+  {
+    "id": "V16B",
+    "name": "Sommerrollen · Garnelen",
+    "description": "Mit knusprigen Garnelen",
+    "price": 650,
+    "category": "Vorspeisen",
+    "image": "dish-v16b-sommerrollen-garnelen.webp"
+  },
+  {
+    "id": "V6",
+    "name": "Poke Bowl mit Hähnchen",
+    "description": "Gebackenes Hühnerfleisch, Sushireis, Salat, Edamame, Wakame, Avocado, Gurke und Mango. Mayo-Chili-, Unagi- und Mango-Sauce.",
+    "price": 1590,
+    "category": "Poke Bowls",
+    "image": "dish-v6-poke-bowl-hahnchen.webp"
+  },
+  {
+    "id": "V7",
+    "name": "Fire Bowl",
+    "description": "Flambierter Lachs und Thunfisch · scharf, Sushireis, Salat, Edamame, Wakame, Avocado, Gurke und Mango. Mayo-Chili-, Unagi- und Mango-Sauce.",
+    "price": 1690,
+    "category": "Poke Bowls",
+    "image": "dish-v7-fire-bowl.webp"
+  },
+  {
+    "id": "V8",
+    "name": "Wonder Bowl",
+    "description": "Sashimi, Sushireis, Salat, Edamame, Wakame, Avocado, Gurke und Mango. Mayo-Chili-, Unagi- und Mango-Sauce.",
+    "price": 1590,
+    "category": "Poke Bowls",
+    "image": "dish-v8-wonder-bowl.webp"
+  },
+  {
+    "id": "V9",
+    "name": "Buddha Bowl",
+    "description": "Tofu, Sushireis, Salat, Edamame, Wakame, Avocado, Gurke und Mango. Mayo-Chili-, Unagi- und Mango-Sauce.",
+    "price": 1390,
+    "category": "Poke Bowls",
+    "image": "dish-v9-buddha-bowl.webp"
+  },
+  {
+    "id": "S3A",
+    "name": "Kappa Maki",
+    "description": "Gurke · 8 Stück",
+    "price": 430,
+    "category": "Maki",
+    "image": null
+  },
+  {
+    "id": "S3B",
+    "name": "Kappa Rucola Maki",
+    "description": "Rucola und Gurke · 8 Stück",
+    "price": 430,
+    "category": "Maki",
+    "image": null
+  },
+  {
+    "id": "S4",
+    "name": "Avocado Maki",
+    "description": "Avocado · 8 Stück",
+    "price": 430,
+    "category": "Maki",
+    "image": null
+  },
+  {
+    "id": "S5",
+    "name": "Tamago Maki",
+    "description": "Ei · 8 Stück",
+    "price": 430,
+    "category": "Maki",
+    "image": null
+  },
+  {
+    "id": "S6",
+    "name": "Paprika Maki",
+    "description": "Paprika · 8 Stück",
+    "price": 430,
+    "category": "Maki",
+    "image": null
+  },
+  {
+    "id": "S7",
+    "name": "Mango Maki",
+    "description": "Mango · 8 Stück",
+    "price": 430,
+    "category": "Maki",
+    "image": null
+  },
+  {
+    "id": "S8",
+    "name": "Kani Maki",
+    "description": "Surimi · 8 Stück",
+    "price": 500,
+    "category": "Maki",
+    "image": null
+  },
+  {
+    "id": "S9",
+    "name": "Sake Maki",
+    "description": "Lachs · 8 Stück",
+    "price": 500,
+    "category": "Maki",
+    "image": "sake-maki.webp"
+  },
+  {
+    "id": "S10",
+    "name": "Sake Avocado Maki",
+    "description": "Lachs und Avocado · 8 Stück",
+    "price": 500,
+    "category": "Maki",
+    "image": null
+  },
+  {
+    "id": "S11",
+    "name": "Tekka Maki",
+    "description": "Thunfisch · 8 Stück",
+    "price": 500,
+    "category": "Maki",
+    "image": null
+  },
+  {
+    "id": "S12",
+    "name": "Tekka Kappa Maki",
+    "description": "Thunfisch und Gurke · 8 Stück",
+    "price": 600,
+    "category": "Maki",
+    "image": null
+  },
+  {
+    "id": "S13",
+    "name": "Tekka Avocado Maki",
+    "description": "Thunfisch und Avocado · 8 Stück",
+    "price": 600,
+    "category": "Maki",
+    "image": null
+  },
+  {
+    "id": "S14",
+    "name": "Unagi Maki",
+    "description": "Süßwasseraal · 8 Stück",
+    "price": 600,
+    "category": "Maki",
+    "image": null
+  },
+  {
+    "id": "S15",
+    "name": "Ebi Maki",
+    "description": "Garnelen · 8 Stück",
+    "price": 600,
+    "category": "Maki",
+    "image": null
+  },
+  {
+    "id": "S16",
+    "name": "Ebi Avocado Maki",
+    "description": "Garnelen und Avocado · 8 Stück",
+    "price": 600,
+    "category": "Maki",
+    "image": null
+  },
+  {
+    "id": "S17",
+    "name": "California",
+    "description": "Surimi, Avocado, Tobiko · 8 Stück",
+    "price": 850,
+    "category": "Inside-Out",
+    "image": null
+  },
+  {
+    "id": "S18A",
+    "name": "Alaska",
+    "description": "Lachs, Avocado, Tobiko · 8 Stück",
+    "price": 850,
+    "category": "Inside-Out",
+    "image": null
+  },
+  {
+    "id": "S18B",
+    "name": "Lachs gebacken",
+    "description": "Gebackener Lachs, Gurke, Frischkäse, Sesam · 8 Stück",
+    "price": 850,
+    "category": "Inside-Out",
+    "image": null
+  },
+  {
+    "id": "S19A",
+    "name": "Maguro",
+    "description": "Thunfisch, Avocado, Tobiko · 8 Stück",
+    "price": 900,
+    "category": "Inside-Out",
+    "image": null
+  },
+  {
+    "id": "S19B",
+    "name": "Thunfisch gekocht",
+    "description": "Gekochter Thunfisch, Gurke, Mayonnaise, Chilisauce, Lauchzwiebeln, Sesam · 8 Stück",
+    "price": 900,
+    "category": "Inside-Out",
+    "image": null
+  },
+  {
+    "id": "S20A",
+    "name": "Vegetarisch",
+    "description": "Gurke, Avocado, Sesam · 8 Stück",
+    "price": 750,
+    "category": "Inside-Out",
+    "image": null
+  },
+  {
+    "id": "S20B",
+    "name": "Vegetarisch · Mango",
+    "description": "Rucola, Gurke, Mango, Sesam · 8 Stück",
+    "price": 800,
+    "category": "Inside-Out",
+    "image": null
+  },
+  {
+    "id": "S20C",
+    "name": "Vegetarisch · Avocado-Mantel",
+    "description": "Gurke, Rucola und Mango, ummantelt mit Avocado · 8 Stück",
+    "price": 1050,
+    "category": "Inside-Out",
+    "image": null
+  },
+  {
+    "id": "S21",
+    "name": "Salmon Skin",
+    "description": "Lachshaut, Mayonnaise, Frischkäse, Gurke, Sesam · 8 Stück",
+    "price": 850,
+    "category": "Inside-Out",
+    "image": "inside-out-rolls.webp"
+  },
+  {
+    "id": "S22",
+    "name": "Ebi Tempura",
+    "description": "Frittierte Garnelen, Avocado, Frischkäse, Sesam · 8 Stück",
+    "price": 950,
+    "category": "Inside-Out",
+    "image": null
+  },
+  {
+    "id": "S23",
+    "name": "Cali Tempura",
+    "description": "Frittierter Surimi, gebackene Avocado, Frischkäse, Sesam · 8 Stück",
+    "price": 900,
+    "category": "Inside-Out",
+    "image": null
+  },
+  {
+    "id": "S24",
+    "name": "Unagi",
+    "description": "Süßwasseraal, Gurke, Sesam · 8 Stück",
+    "price": 950,
+    "category": "Inside-Out",
+    "image": null
+  },
+  {
+    "id": "S25",
+    "name": "Ente Ura Maki",
+    "description": "Knusprige Entenbrust, Avocado, Frischkäse, Sesam · 8 Stück",
+    "price": 900,
+    "category": "Inside-Out",
+    "image": null
+  },
+  {
+    "id": "S26",
+    "name": "Chicken Ura Maki",
+    "description": "Gebackene Hühnerbrust, Avocado, Frischkäse, Sesam · 8 Stück",
+    "price": 850,
+    "category": "Inside-Out",
+    "image": null
+  },
+  {
+    "id": "S27",
+    "name": "Sake Nigiri",
+    "description": "Lachs · 2 Stück",
+    "price": 450,
+    "category": "Nigiri",
+    "image": "sake-nigiri.webp"
+  },
+  {
+    "id": "S28",
+    "name": "Maguro Nigiri",
+    "description": "Thunfisch · 2 Stück",
+    "price": 500,
+    "category": "Nigiri",
+    "image": null
+  },
+  {
+    "id": "S29",
+    "name": "Ebi Nigiri",
+    "description": "Garnele · 2 Stück",
+    "price": 500,
+    "category": "Nigiri",
+    "image": null
+  },
+  {
+    "id": "S30",
+    "name": "Aburi Sake",
+    "description": "Flambierter Lachs · 2 Stück",
+    "price": 450,
+    "category": "Nigiri",
+    "image": null
+  },
+  {
+    "id": "S31",
+    "name": "Aburi Maguro",
+    "description": "Flambierter Thunfisch · 2 Stück",
+    "price": 500,
+    "category": "Nigiri",
+    "image": null
+  },
+  {
+    "id": "S32A",
+    "name": "Avocado Nigiri",
+    "description": "Avocado · 2 Stück",
+    "price": 400,
+    "category": "Nigiri",
+    "image": null
+  },
+  {
+    "id": "S32B",
+    "name": "Aal Nigiri",
+    "description": "Süßwasseraal · 2 Stück",
+    "price": 550,
+    "category": "Nigiri",
+    "image": null
+  },
+  {
+    "id": "S33A",
+    "name": "Crispy Tiger · Lachs",
+    "description": "Frittierte Garnelen, Mango, Avocado, Frischkäse; umhüllt mit flambiertem Lachs · 8 Stück · Mayo-Chili-, Unagi- und Mango-Sauce",
+    "price": 1350,
+    "category": "An Sushibar’s Special",
+    "image": "crispy-tiger.webp"
+  },
+  {
+    "id": "S33B",
+    "name": "Crispy Tiger · Avocado",
+    "description": "Frittierte Garnelen, Mango, Avocado, Frischkäse; umhüllt mit Avocado · 8 Stück · Mayo-Chili-, Unagi- und Mango-Sauce",
+    "price": 1350,
+    "category": "An Sushibar’s Special",
+    "image": null
+  },
+  {
+    "id": "S33C",
+    "name": "Crispy Tiger · Gurke",
+    "description": "Frittierte Garnelen, Mango, Avocado, Frischkäse; umhüllt mit Gurke · 8 Stück · Mayo-Chili-, Unagi- und Mango-Sauce",
+    "price": 1350,
+    "category": "An Sushibar’s Special",
+    "image": null
+  },
+  {
+    "id": "S34",
+    "name": "Tuna Fire",
+    "description": "Lachshaut, Avocado, Mango, Frischkäse; umhüllt mit flambiertem Thunfisch · 8 Stück · Mayo-Chili-, Unagi- und Mango-Sauce",
+    "price": 1450,
+    "category": "An Sushibar’s Special",
+    "image": null
+  },
+  {
+    "id": "S35",
+    "name": "Sake Fancy",
+    "description": "Surimi, Mango, Avocado, Frischkäse; umhüllt mit flambiertem Lachs · 8 Stück · Mayo-Chili-, Unagi- und Mango-Sauce",
+    "price": 1350,
+    "category": "An Sushibar’s Special",
+    "image": null
+  },
+  {
+    "id": "S36",
+    "name": "Nitro Ebi",
+    "description": "Lachshaut, Mango, Avocado, Frischkäse; umhüllt mit gekochten Garnelen · 8 Stück · Mayo-Chili-, Unagi- und Mango-Sauce",
+    "price": 1350,
+    "category": "An Sushibar’s Special",
+    "image": null
+  },
+  {
+    "id": "S37",
+    "name": "Home Temptation",
+    "description": "Frittierte Avocado, Mango, Tobiko, Frischkäse; umhüllt mit flambiertem Lachs · 8 Stück · Mayo-Chili-, Unagi- und Mango-Sauce",
+    "price": 1350,
+    "category": "An Sushibar’s Special",
+    "image": null
+  },
+  {
+    "id": "S38-6",
+    "name": "Salmon Tempura · 6 Stück",
+    "description": "Lachs, Avocado, Frischkäse. Gebackene Rolle mit Mayo-Chili-, Unagi- und Mango-Sauce.",
+    "price": 900,
+    "category": "Big Rolls",
+    "image": "crispy-big-rolls.webp"
+  },
+  {
+    "id": "S38-12",
+    "name": "Salmon Tempura · 12 Stück",
+    "description": "Lachs, Avocado, Frischkäse. Gebackene Rolle mit Mayo-Chili-, Unagi- und Mango-Sauce.",
+    "price": 1500,
+    "category": "Big Rolls",
+    "image": "crispy-big-rolls.webp"
+  },
+  {
+    "id": "S39-6",
+    "name": "Tuna Tempura · 6 Stück",
+    "description": "Thunfisch, Avocado, Frischkäse. Gebackene Rolle mit Mayo-Chili-, Unagi- und Mango-Sauce.",
+    "price": 950,
+    "category": "Big Rolls",
+    "image": null
+  },
+  {
+    "id": "S39-12",
+    "name": "Tuna Tempura · 12 Stück",
+    "description": "Thunfisch, Avocado, Frischkäse. Gebackene Rolle mit Mayo-Chili-, Unagi- und Mango-Sauce.",
+    "price": 1600,
+    "category": "Big Rolls",
+    "image": null
+  },
+  {
+    "id": "S40-6",
+    "name": "Shrimp Tempura · 6 Stück",
+    "description": "Garnele, Avocado, Frischkäse. Gebackene Rolle mit Mayo-Chili-, Unagi- und Mango-Sauce.",
+    "price": 950,
+    "category": "Big Rolls",
+    "image": null
+  },
+  {
+    "id": "S40-12",
+    "name": "Shrimp Tempura · 12 Stück",
+    "description": "Garnele, Avocado, Frischkäse. Gebackene Rolle mit Mayo-Chili-, Unagi- und Mango-Sauce.",
+    "price": 1600,
+    "category": "Big Rolls",
+    "image": null
+  },
+  {
+    "id": "S41-6",
+    "name": "An Special Tempura · 6 Stück",
+    "description": "Lachs, Thunfisch, Süßwasseraal, Garnele, Avocado, Frischkäse. Gebackene Rolle mit Mayo-Chili-, Unagi- und Mango-Sauce.",
+    "price": 1000,
+    "category": "Big Rolls",
+    "image": null
+  },
+  {
+    "id": "S41-12",
+    "name": "An Special Tempura · 12 Stück",
+    "description": "Lachs, Thunfisch, Süßwasseraal, Garnele, Avocado, Frischkäse. Gebackene Rolle mit Mayo-Chili-, Unagi- und Mango-Sauce.",
+    "price": 1700,
+    "category": "Big Rolls",
+    "image": null
+  },
+  {
+    "id": "S42-6",
+    "name": "Vegetarische Tempura · 6 Stück",
+    "description": "Gurke, Rettich, Avocado, Frischkäse. Gebackene Rolle mit Mayo-Chili-, Unagi- und Mango-Sauce.",
+    "price": 850,
+    "category": "Big Rolls",
+    "image": null
+  },
+  {
+    "id": "S42-12",
+    "name": "Vegetarische Tempura · 12 Stück",
+    "description": "Gurke, Rettich, Avocado, Frischkäse. Gebackene Rolle mit Mayo-Chili-, Unagi- und Mango-Sauce.",
+    "price": 1500,
+    "category": "Big Rolls",
+    "image": null
+  },
+  {
+    "id": "S50-6",
+    "name": "Chicken Tempura · 6 Stück",
+    "description": "Gebackene Hühnerbrust, Avocado, Frischkäse. Gebackene Rolle mit Mayo-Chili-, Unagi- und Mango-Sauce.",
+    "price": 950,
+    "category": "Big Rolls",
+    "image": null
+  },
+  {
+    "id": "S50-12",
+    "name": "Chicken Tempura · 12 Stück",
+    "description": "Gebackene Hühnerbrust, Avocado, Frischkäse. Gebackene Rolle mit Mayo-Chili-, Unagi- und Mango-Sauce.",
+    "price": 1550,
+    "category": "Big Rolls",
+    "image": null
+  },
+  {
+    "id": "S51-6",
+    "name": "Surimi Roll · Crispy · 6 Stück",
+    "description": "Surimi, Avocado, Frischkäse, Gurke. Gebackene Rolle mit Mayo-Chili-, Unagi- und Mango-Sauce.",
+    "price": 900,
+    "category": "Big Rolls",
+    "image": null
+  },
+  {
+    "id": "S51-12",
+    "name": "Surimi Roll · Crispy · 12 Stück",
+    "description": "Surimi, Avocado, Frischkäse, Gurke. Gebackene Rolle mit Mayo-Chili-, Unagi- und Mango-Sauce.",
+    "price": 1500,
+    "category": "Big Rolls",
+    "image": null
+  },
+  {
+    "id": "S43",
+    "name": "Futo Maki",
+    "description": "Lachs, Thunfisch, Surimi, Avocado, Gurke, Tobiko",
+    "price": 900,
+    "category": "Futo Maki",
+    "image": "futo-maki.webp"
+  },
+  {
+    "id": "S44",
+    "name": "Aburi Salmon 1",
+    "description": "3 Scheiben flambiertes Lachsfilet, Seetangsalat",
+    "price": 950,
+    "category": "Sashimi",
+    "image": null
+  },
+  {
+    "id": "S45",
+    "name": "Aburi Salmon 2",
+    "description": "8 Scheiben flambiertes Lachsfilet, Seetangsalat",
+    "price": 1650,
+    "category": "Sashimi",
+    "image": null
+  },
+  {
+    "id": "S46",
+    "name": "Sashimi Tuna 1",
+    "description": "3 Scheiben Thunfisch, Seetangsalat",
+    "price": 1050,
+    "category": "Sashimi",
+    "image": "tuna-sashimi.webp"
+  },
+  {
+    "id": "S47",
+    "name": "Sashimi Tuna 2",
+    "description": "8 Scheiben Thunfisch, Seetangsalat",
+    "price": 1750,
+    "category": "Sashimi",
+    "image": "tuna-sashimi.webp"
+  },
+  {
+    "id": "S48",
+    "name": "Aburi Tuna",
+    "description": "8 Scheiben flambiertes Thunfischfilet, Seetangsalat",
+    "price": 1750,
+    "category": "Sashimi",
+    "image": null
+  },
+  {
+    "id": "S49",
+    "name": "Sashimi Mix",
+    "description": "4 Scheiben Lachs, 4 Scheiben Thunfisch, Seetangsalat",
+    "price": 1750,
+    "category": "Sashimi",
+    "image": null
+  },
+  {
+    "id": "MENU1",
+    "name": "Sushi Menü 1",
+    "description": "24 Maki: 8 Avocado, 8 Kappa, 8 Rettich",
+    "price": 1150,
+    "category": "Sushi Menüs",
+    "image": "sushi-menu-1.webp"
+  },
+  {
+    "id": "MENU2",
+    "name": "Sushi Menü 2",
+    "description": "24 Maki: 8 Sake, 8 Tekka, 8 Avocado",
+    "price": 1250,
+    "category": "Sushi Menüs",
+    "image": "sushi-menu-2.webp"
+  },
+  {
+    "id": "MENU3",
+    "name": "Sushi Menü 3",
+    "description": "8 vegetarische Inside-Out, 8 Kappa Maki, 8 Avocado Maki",
+    "price": 1350,
+    "category": "Sushi Menüs",
+    "image": "sushi-menu-3.webp"
+  },
+  {
+    "id": "MENU4",
+    "name": "Sushi Menü 4",
+    "description": "8 Inside-Out (4 Alaska, 4 California), 8 Maki (4 Sake, 4 Avocado)",
+    "price": 1350,
+    "category": "Sushi Menüs",
+    "image": "sushi-menu-4.webp"
+  },
+  {
+    "id": "MENU5",
+    "name": "Sushi Menü 5",
+    "description": "8 Salmon Skin Inside-Out, 6 Nigiri (2 Sake, 2 Maguro, 2 Ebi)",
+    "price": 1750,
+    "category": "Sushi Menüs",
+    "image": "sushi-menu-5.webp"
+  },
+  {
+    "id": "MENU6",
+    "name": "Sushi Menü 6",
+    "description": "8 Alaska Inside-Out, 6 Nigiri (2 Sake, 2 Maguro, 2 Ebi)",
+    "price": 1750,
+    "category": "Sushi Menüs",
+    "image": "sushi-menu-6.webp"
+  },
+  {
+    "id": "MENU7",
+    "name": "Sushi Menü 7",
+    "description": "6 Salmon Tempura, 6 Nigiri (2 Sake, 2 Maguro, 2 Ebi)",
+    "price": 1650,
+    "category": "Sushi Menüs",
+    "image": "sushi-menu-7.webp"
+  },
+  {
+    "id": "MENU8",
+    "name": "Sushi Menü 8",
+    "description": "8 Crispy Tiger Inside-Out, 6 Nigiri (2 Sake, 2 Maguro, 2 Ebi)",
+    "price": 1950,
+    "category": "Sushi Menüs",
+    "image": "sushi-menu-8.webp"
+  },
+  {
+    "id": "MENU9",
+    "name": "Sushi Menü 9",
+    "description": "2 Sake Nigiri, 16 Maki (8 Avocado, 8 Tekka)",
+    "price": 1050,
+    "category": "Sushi Menüs",
+    "image": "sushi-menu-9.webp"
+  },
+  {
+    "id": "MENU10",
+    "name": "Sushi Menü 10",
+    "description": "6 Salmon Tempura, 8 Crispy Tiger, 16 Maki (8 Sake, 8 Avocado), 6 Nigiri (2 Sake, 2 Ebi, 2 Maguro), 3 Scheiben Aburi Salmon Sashimi mit Seetang",
+    "price": 4500,
+    "category": "Sushi Menüs",
+    "image": "sushi-menu-10.webp"
+  },
+  {
+    "id": "MENU11",
+    "name": "Sushi Menü 11",
+    "description": "12 Tuna Tempura, 16 Inside-Out (8 Crispy Tiger, 8 Alaska), 16 Maki (8 Sake, 8 Tekka), 6 Nigiri (2 Sake, 2 Ebi, 2 Maguro), 3 Scheiben Aburi Salmon Sashimi mit Seetang",
+    "price": 5500,
+    "category": "Sushi Menüs",
+    "image": "sushi-menu-11.webp"
+  },
+  {
+    "id": "MENU12",
+    "name": "Sushi Menü 12",
+    "description": "6 Salmon Tempura, 6 Tuna Tempura, vegetarische Rollen, Kappa, Sake, Paprika, Crispy Tiger, Futo Maki, Aburi Salmon 1, Sake-, Maguro- und Ebi-Nigiri",
+    "price": 8990,
+    "category": "Sushi Menüs",
+    "image": null
+  },
+  {
+    "id": "17",
+    "name": "Gebratene Nudeln · Vegetarisch",
+    "description": "Sojakeime, Ei und Gemüse",
+    "price": 890,
+    "category": "Gebratene Nudeln",
+    "image": "dish-17-noodles-vegetarisch.webp"
+  },
+  {
+    "id": "18",
+    "name": "Gebratene Nudeln · Hühnerfleisch",
+    "description": "Ei und Gemüse",
+    "price": 1050,
+    "category": "Gebratene Nudeln",
+    "image": "dish-18-noodles-huhn.webp"
+  },
+  {
+    "id": "22",
+    "name": "Gebratene Nudeln · Garnelen",
+    "description": "Ei und Gemüse",
+    "price": 1300,
+    "category": "Gebratene Nudeln",
+    "image": "dish-22-noodles-garnelen.webp"
+  },
+  {
+    "id": "23",
+    "name": "Gebratene Nudeln · Hühnerbrust gebacken",
+    "description": "Gebackene Hühnerbrust",
+    "price": 1250,
+    "category": "Gebratene Nudeln",
+    "image": "dish-23-noodles-knuspriges-huhn.webp"
+  },
+  {
+    "id": "24",
+    "name": "Gebratene Nudeln · Ente gebacken",
+    "description": "Gebackene Ente und Gemüse",
+    "price": 1300,
+    "category": "Gebratene Nudeln",
+    "image": "dish-24-noodles-ente.webp"
+  },
+  {
+    "id": "25",
+    "name": "Gebratener Reis · Vegetarisch",
+    "description": "Sojakeime, Ei und Gemüse",
+    "price": 890,
+    "category": "Gebratener Reis",
+    "image": "dish-25-rice-vegetarisch.webp"
+  },
+  {
+    "id": "26",
+    "name": "Gebratener Reis · Hühnerfleisch",
+    "description": "Ei und Gemüse",
+    "price": 1050,
+    "category": "Gebratener Reis",
+    "image": "dish-26-rice-huhn.webp"
+  },
+  {
+    "id": "30",
+    "name": "Gebratener Reis · Garnelen",
+    "description": "Ei und Gemüse",
+    "price": 1300,
+    "category": "Gebratener Reis",
+    "image": "dish-30-rice-garnelen.webp"
+  },
+  {
+    "id": "31",
+    "name": "Gebratener Reis · Hühnerbrust gebacken",
+    "description": "Gebackene Hühnerbrust",
+    "price": 1250,
+    "category": "Gebratener Reis",
+    "image": "dish-31-rice-knuspriges-huhn.webp"
+  },
+  {
+    "id": "32",
+    "name": "Gebratener Reis · Ente gebacken",
+    "description": "Gebackene Ente und Gemüse",
+    "price": 1300,
+    "category": "Gebratener Reis",
+    "image": "dish-32-rice-ente.webp"
+  },
+  {
+    "id": "38",
+    "name": "Hühnerfleisch gebraten · Pikante Sauce",
+    "description": "Mit verschiedenem Gemüse. Mit Reis.",
+    "price": 1090,
+    "category": "Gebratenes Hühnerfleisch",
+    "image": "dish-38-stir-fried-chicken-pikant.webp"
+  },
+  {
+    "id": "39",
+    "name": "Hühnerfleisch gebraten · Süß-Sauer-Sauce",
+    "description": "Mit Ananas und verschiedenem Gemüse. Mit Reis.",
+    "price": 1090,
+    "category": "Gebratenes Hühnerfleisch",
+    "image": "dish-39-stir-fried-chicken-suss-sauer.webp"
+  },
+  {
+    "id": "42",
+    "name": "Hühnerfleisch gebraten · Gelbes Curry",
+    "description": "Mit Kokosmilch und verschiedenem Gemüse. Mit Reis.",
+    "price": 1190,
+    "category": "Gebratenes Hühnerfleisch",
+    "image": "dish-42-stir-fried-chicken-gelbes-curry.webp"
+  },
+  {
+    "id": "43",
+    "name": "Hühnerfleisch gebraten · Rotes Curry",
+    "description": "Mit Kokosmilch und verschiedenem Gemüse. Mit Reis.",
+    "price": 1190,
+    "category": "Gebratenes Hühnerfleisch",
+    "image": "dish-43-stir-fried-chicken-rotes-curry.webp"
+  },
+  {
+    "id": "46",
+    "name": "Hühnerfleisch gebacken · Pikante Sauce",
+    "description": "Mit verschiedenem Gemüse. Mit Reis.",
+    "price": 1250,
+    "category": "Gebackenes Hühnerfleisch",
+    "image": "dish-46-crispy-breaded-chicken-breast-pikant.webp"
+  },
+  {
+    "id": "47",
+    "name": "Hühnerfleisch gebacken · Süß-Sauer-Sauce",
+    "description": "Mit Ananas und verschiedenem Gemüse. Mit Reis.",
+    "price": 1250,
+    "category": "Gebackenes Hühnerfleisch",
+    "image": "dish-47-crispy-breaded-chicken-breast-suss-sauer.webp"
+  },
+  {
+    "id": "49",
+    "name": "Hühnerfleisch gebacken · Gelbes Curry",
+    "description": "Mit Kokosmilch und verschiedenem Gemüse. Mit Reis.",
+    "price": 1290,
+    "category": "Gebackenes Hühnerfleisch",
+    "image": "dish-49-crispy-breaded-chicken-breast-gelbes-curry.webp"
+  },
+  {
+    "id": "50",
+    "name": "Hühnerfleisch gebacken · Rotes Curry",
+    "description": "Mit Kokosmilch und verschiedenem Gemüse. Mit Reis.",
+    "price": 1290,
+    "category": "Gebackenes Hühnerfleisch",
+    "image": "dish-50-crispy-breaded-chicken-breast-rotes-curry.webp"
+  },
+  {
+    "id": "53",
+    "name": "Ente gebacken · Pikante Sauce",
+    "description": "Mit verschiedenem Gemüse. Mit Reis.",
+    "price": 1350,
+    "category": "Gebackene Ente",
+    "image": "duck-rice-real.webp"
+  },
+  {
+    "id": "54",
+    "name": "Ente gebacken · Süß-Sauer-Sauce",
+    "description": "Mit Ananas und verschiedenem Gemüse. Mit Reis.",
+    "price": 1350,
+    "category": "Gebackene Ente",
+    "image": "dish-54-crispy-duck-breast-slices-suss-sauer.webp"
+  },
+  {
+    "id": "57",
+    "name": "Ente gebacken · Gelbes Curry",
+    "description": "Mit Kokosmilch und verschiedenem Gemüse. Mit Reis.",
+    "price": 1450,
+    "category": "Gebackene Ente",
+    "image": "dish-57-crispy-duck-breast-slices-gelbes-curry.webp"
+  },
+  {
+    "id": "58",
+    "name": "Ente gebacken · Rotes Curry",
+    "description": "Mit Kokosmilch und verschiedenem Gemüse. Mit Reis.",
+    "price": 1450,
+    "category": "Gebackene Ente",
+    "image": "dish-58-crispy-duck-breast-slices-rotes-curry.webp"
+  },
+  {
+    "id": "67",
+    "name": "Rindfleisch gebraten · Pikante Sauce",
+    "description": "Mit verschiedenem Gemüse. Mit Reis.",
+    "price": 1350,
+    "category": "Gebratenes Rindfleisch",
+    "image": "dish-67-stir-fried-beef-pikant.webp"
+  },
+  {
+    "id": "71",
+    "name": "Rindfleisch gebraten · Gelbes Curry",
+    "description": "Mit Kokosmilch und verschiedenem Gemüse. Mit Reis.",
+    "price": 1450,
+    "category": "Gebratenes Rindfleisch",
+    "image": "dish-71-stir-fried-beef-gelbes-curry.webp"
+  },
+  {
+    "id": "72",
+    "name": "Rindfleisch gebraten · Rotes Curry",
+    "description": "Mit Kokosmilch und verschiedenem Gemüse. Mit Reis.",
+    "price": 1450,
+    "category": "Gebratenes Rindfleisch",
+    "image": "dish-72-stir-fried-beef-rotes-curry.webp"
+  },
+  {
+    "id": "73",
+    "name": "Garnelen gebraten · Pikante Sauce",
+    "description": "Mit verschiedenem Gemüse. Mit Reis.",
+    "price": 1350,
+    "category": "Gebratene Garnelen",
+    "image": "dish-73-shrimp-pikant.webp"
+  },
+  {
+    "id": "74",
+    "name": "Garnelen gebraten · Süß-Sauer-Sauce",
+    "description": "Mit Ananas und verschiedenem Gemüse. Mit Reis.",
+    "price": 1350,
+    "category": "Gebratene Garnelen",
+    "image": null
+  },
+  {
+    "id": "76",
+    "name": "Garnelen gebraten · Gelbes Curry",
+    "description": "Mit Kokosmilch und verschiedenem Gemüse. Mit Reis.",
+    "price": 1450,
+    "category": "Gebratene Garnelen",
+    "image": null
+  },
+  {
+    "id": "77",
+    "name": "Garnelen gebraten · Rotes Curry",
+    "description": "Mit Kokosmilch und verschiedenem Gemüse. Mit Reis.",
+    "price": 1450,
+    "category": "Gebratene Garnelen",
+    "image": "dish-77-shrimp-rotes-curry.webp"
+  },
+  {
+    "id": "80",
+    "name": "Lachssteak · Pikante Sauce",
+    "description": "Mit verschiedenem Gemüse. Mit Reis.",
+    "price": 1450,
+    "category": "Lachssteak",
+    "image": null
+  },
+  {
+    "id": "81",
+    "name": "Lachssteak · Süß-Sauer-Sauce",
+    "description": "Mit Ananas und verschiedenem Gemüse. Mit Reis.",
+    "price": 1450,
+    "category": "Lachssteak",
+    "image": "dish-81-grilled-salmon-fillet-suss-sauer.webp"
+  },
+  {
+    "id": "83",
+    "name": "Lachssteak · Gelbes Curry",
+    "description": "Mit Kokosmilch und verschiedenem Gemüse. Mit Reis.",
+    "price": 1600,
+    "category": "Lachssteak",
+    "image": null
+  },
+  {
+    "id": "84",
+    "name": "Lachssteak · Rotes Curry",
+    "description": "Mit Kokosmilch und verschiedenem Gemüse. Mit Reis.",
+    "price": 1600,
+    "category": "Lachssteak",
+    "image": null
+  },
+  {
+    "id": "100",
+    "name": "Tofu gebraten · Pikante Sauce",
+    "description": "Mit verschiedenem Gemüse. Mit Reis.",
+    "price": 1090,
+    "category": "Vegetarische Gerichte",
+    "image": "tofu-vegetables.webp"
+  },
+  {
+    "id": "102",
+    "name": "Tofu gebraten · Süß-Sauer-Sauce",
+    "description": "Mit Ananas und verschiedenem Gemüse. Mit Reis.",
+    "price": 1090,
+    "category": "Vegetarische Gerichte",
+    "image": null
+  },
+  {
+    "id": "103",
+    "name": "Tofu gebraten · Gelbes Curry",
+    "description": "Mit Kokosmilch und verschiedenem Gemüse. Mit Reis.",
+    "price": 1190,
+    "category": "Vegetarische Gerichte",
+    "image": null
+  },
+  {
+    "id": "104",
+    "name": "Tofu gebraten · Rotes Curry",
+    "description": "Mit Kokosmilch und verschiedenem Gemüse. Mit Reis.",
+    "price": 1190,
+    "category": "Vegetarische Gerichte",
+    "image": null
+  },
+  {
+    "id": "105",
+    "name": "Gemüse gebraten · Pikante Sauce",
+    "description": "Mit verschiedenem Gemüse. Mit Reis.",
+    "price": 950,
+    "category": "Vegetarische Gerichte",
+    "image": null
+  },
+  {
+    "id": "106",
+    "name": "Gemüse gebraten · Süß-Sauer-Sauce",
+    "description": "Mit Ananas und verschiedenem Gemüse. Mit Reis.",
+    "price": 950,
+    "category": "Vegetarische Gerichte",
+    "image": null
+  },
+  {
+    "id": "107",
+    "name": "Gemüse gebraten · Gelbes Curry",
+    "description": "Mit Kokosmilch und verschiedenem Gemüse. Mit Reis.",
+    "price": 1050,
+    "category": "Vegetarische Gerichte",
+    "image": null
+  },
+  {
+    "id": "108",
+    "name": "Gemüse gebraten · Rotes Curry",
+    "description": "Mit Kokosmilch und verschiedenem Gemüse. Mit Reis.",
+    "price": 1050,
+    "category": "Vegetarische Gerichte",
+    "image": null
+  },
+  {
+    "id": "110A",
+    "name": "Phở Bò · Rind",
+    "description": "Vietnamesische Reisbandnudelsuppe mit Ingwer, Koriander, Frühlingszwiebeln und Sojasprossen",
+    "price": 1250,
+    "category": "Vietnamesische Gerichte",
+    "image": "pho-bo.webp"
+  },
+  {
+    "id": "110B",
+    "name": "Phở Gà · Huhn",
+    "description": "Vietnamesische Reisbandnudelsuppe mit Ingwer, Koriander, Frühlingszwiebeln und Sojasprossen",
+    "price": 1250,
+    "category": "Vietnamesische Gerichte",
+    "image": null
+  },
+  {
+    "id": "110C",
+    "name": "Phở Bò Gà · Rind & Huhn",
+    "description": "Vietnamesische Reisbandnudelsuppe mit Ingwer, Koriander, Frühlingszwiebeln und Sojasprossen",
+    "price": 1350,
+    "category": "Vietnamesische Gerichte",
+    "image": null
+  },
+  {
+    "id": "110D",
+    "name": "Phở Đậu · Tofu",
+    "description": "Vietnamesische Reisbandnudelsuppe mit Ingwer, Koriander, Frühlingszwiebeln und Sojasprossen",
+    "price": 1250,
+    "category": "Vietnamesische Gerichte",
+    "image": null
+  },
+  {
+    "id": "113A",
+    "name": "Bún Bò Nam Bộ",
+    "description": "Lauwarme Reisnudeln mit Salat, Kräutern, Erdnüssen, Röstzwiebeln und Fischsauce. Mit Rindfleisch.",
+    "price": 1250,
+    "category": "Vietnamesische Gerichte",
+    "image": null
+  },
+  {
+    "id": "113B",
+    "name": "Bún Nem",
+    "description": "Lauwarme Reisnudeln mit Salat, Kräutern, Erdnüssen, Röstzwiebeln und Fischsauce. Mit Frühlingsrollen.",
+    "price": 1200,
+    "category": "Vietnamesische Gerichte",
+    "image": null
+  },
+  {
+    "id": "113C",
+    "name": "Bún Đậu",
+    "description": "Lauwarme Reisnudeln mit Salat, Kräutern, Erdnüssen, Röstzwiebeln und Fischsauce. Mit Tofu.",
+    "price": 1200,
+    "category": "Vietnamesische Gerichte",
+    "image": null
+  },
+  {
+    "id": "118",
+    "name": "Gebackene Bananen",
+    "description": "Mit Honig",
+    "price": 450,
+    "category": "Nachtisch",
+    "image": null
+  },
+  {
+    "id": "119",
+    "name": "Gebackene Ananas",
+    "description": "Mit Honig",
+    "price": 450,
+    "category": "Nachtisch",
+    "image": null
+  }
+]

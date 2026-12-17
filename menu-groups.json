@@ -1,0 +1,23 @@
+[
+  {"name":"Vorspeisen","family":"Zum Start","note":"Ein guter Anfang: Suppen, Salate und kleine Bissen.","demos":["V3A","V16B"]},
+  {"name":"Poke Bowls","family":"Zum Start","note":"Sushireis, Gemüse und deine Lieblingszutaten in einer Bowl.","demos":["V6","V7"]},
+  {"name":"Maki","family":"Sushi","note":"Die kleinen Klassiker · 8 Stück.","demos":["S9"]},
+  {"name":"Inside-Out","family":"Sushi","note":"Reis außen, Lieblingszutaten innen · 8 Stück.","demos":["S21"]},
+  {"name":"Nigiri","family":"Sushi","note":"Zwei kleine Bissen, ganz großer Geschmack · 2 Stück.","demos":["S27"]},
+  {"name":"An Sushibar’s Special","family":"Sushi","note":"Unsere Specials · 8 Stück · mit Mayo-Chili-, Unagi- und Mango-Sauce.","demos":["S33A"]},
+  {"name":"Big Rolls","family":"Sushi","note":"Goldbraun gebackene Rollen · 6 oder 12 Stück.","demos":["S38-6"]},
+  {"name":"Futo Maki","family":"Sushi","note":"Große Rollen mit Lachs, Thunfisch, Surimi, Avocado und Gurke.","demos":["S43"]},
+  {"name":"Sashimi","family":"Sushi","note":"Feine Fischscheiben, pur oder flambiert, mit Seetangsalat.","demos":["S46"]},
+  {"name":"Sushi Menüs","family":"Sushi","note":"Einmal alles, bitte. Unsere Sushi-Kombinationen für kleinen und großen Appetit.","demos":["MENU4","MENU10"]},
+  {"name":"Gebratene Nudeln","family":"Asia Küche","note":"Aus dem Wok: gebratene Nudeln mit Gemüse und deinen Lieblingszutaten.","demos":["18","22"]},
+  {"name":"Gebratener Reis","family":"Asia Küche","note":"Gebratener Reis mit Ei und Gemüse, dazu deine Lieblingszutaten.","demos":["26","30"]},
+  {"name":"Gebratenes Hühnerfleisch","family":"Asia Küche","note":"Zartes Huhn, Gemüse und deine Sauce. Alle Gerichte mit Reis.","demos":["38","42"]},
+  {"name":"Gebackenes Hühnerfleisch","family":"Asia Küche","note":"Knuspriges Huhn mit pikanter Sauce, Süß-Sauer oder Curry. Mit Reis.","demos":["46","49"]},
+  {"name":"Gebackene Ente","family":"Asia Küche","note":"Knusprige Ente, Gemüse und deine Sauce. Alle Gerichte mit Reis.","demos":["53","57"]},
+  {"name":"Gebratenes Rindfleisch","family":"Asia Küche","note":"Rindfleisch mit Gemüse, pikanter Sauce oder Curry. Mit Reis.","demos":["67","72"]},
+  {"name":"Gebratene Garnelen","family":"Asia Küche","note":"Garnelen, Gemüse und deine Sauce. Alle Gerichte mit Reis.","demos":["73","77"]},
+  {"name":"Lachssteak","family":"Asia Küche","note":"Lachssteak mit Gemüse und Sauce nach deinem Geschmack. Mit Reis.","demos":["81"]},
+  {"name":"Vegetarische Gerichte","family":"Asia Küche","note":"Tofu oder Gemüse mit pikanter Sauce, Süß-Sauer oder Curry. Mit Reis.","demos":["100"]},
+  {"name":"Vietnamesische Gerichte","family":"Asia Küche","note":"Phở und Bún. Reisnudeln, frische Kräuter und ein kleines Stück Vietnam.","demos":["110A"]},
+  {"name":"Nachtisch","family":"Zum Abschluss","note":"Ein süßer Abschluss: gebackene Bananen oder Ananas mit Honig.","demos":[]}
+]
